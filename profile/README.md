@@ -29,21 +29,21 @@ Platform code is AGPL-3.0; client tooling (`deployvera-mcp`, `hello-deployvera`)
 
 Running your project on DeployVera? Add the badge to your README.
 
-[![Deployed on DeployVera](https://raw.githubusercontent.com/deployvera/.github/main/badges/deployed-on-deployvera.svg)](https://deployvera.com)
+[![Deployed on DeployVera](https://raw.githubusercontent.com/deployvera/.github/main/badges/deployed-on-deployvera.svg)](https://deployvera.com/?utm_source=github&utm_medium=badge&utm_campaign=deployed-on&utm_content=org-profile)
 
 Markdown:
 
 ```md
-[![Deployed on DeployVera](https://raw.githubusercontent.com/deployvera/.github/main/badges/deployed-on-deployvera.svg)](https://deployvera.com)
+[![Deployed on DeployVera](https://raw.githubusercontent.com/deployvera/.github/main/badges/deployed-on-deployvera.svg)](https://deployvera.com/?utm_source=github&utm_medium=badge&utm_campaign=deployed-on&utm_content=YOUR-PROJECT)
 ```
 
 HTML:
 
 ```html
-<a href="https://deployvera.com">
+<a href="https://deployvera.com/?utm_source=github&amp;utm_medium=badge&amp;utm_campaign=deployed-on&amp;utm_content=YOUR-PROJECT">
   <img src="https://raw.githubusercontent.com/deployvera/.github/main/badges/deployed-on-deployvera.svg"
        alt="Deployed on DeployVera" height="20">
 </a>
 ```
 
-The badge reads on both light and dark themes.
+Replace `YOUR-PROJECT` with your repository name (letters, digits, `.`, `_`, `-`), so we can see which projects send visitors. The badge reads on both light and dark themes.
