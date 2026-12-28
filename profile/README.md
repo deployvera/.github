@@ -8,13 +8,12 @@ DeployVera is a deploy and hosting platform built in Türkiye: send your code, w
 
 🌐 [deployvera.com](https://deployvera.com/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=org-profile)
 
-## Open source
+## Public repositories
 
-We are opening the platform up in stages, under the [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) licence. What is public today:
+The platform's code is closed. What is public here:
 
 | Repository | What it is |
 |---|---|
-| [`engine`](https://github.com/deployvera/engine) | The deploy engine: an event-driven agent, edge sync and placement, written in Rust. AGPL-3.0. |
 | [`deployvera-mcp`](https://github.com/deployvera/deployvera-mcp) | Deploy and debug DeployVera projects from Claude Code, Cursor, Codex and any MCP client. MIT. |
 | [`hello-deployvera`](https://github.com/deployvera/hello-deployvera) | A tiny demo app for trying out deploys, including from AI agents. MIT. |
 | [`deployvera-template-n8n`](https://github.com/deployvera/deployvera-template-n8n) | One-click template: n8n. |
@@ -23,7 +22,7 @@ We are opening the platform up in stages, under the [AGPL-3.0](https://www.gnu.o
 | [`deployvera-template-voice-webhook`](https://github.com/deployvera/deployvera-template-voice-webhook) | One-click template: Vapi voice agent tool server. |
 | [`deployvera-template-openclaw`](https://github.com/deployvera/deployvera-template-openclaw) | One-click template: OpenClaw. |
 
-Platform code is AGPL-3.0; client tooling (`deployvera-mcp`, `hello-deployvera`) is MIT. Issues and pull requests are welcome.
+`deployvera-mcp`, `hello-deployvera` and [`skills`](https://github.com/deployvera/skills) are MIT licensed. Issues and pull requests are welcome.
 
 ## Deployed on DeployVera
 
