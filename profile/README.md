@@ -6,7 +6,7 @@ DeployVera is a deploy and hosting platform built in Türkiye: send your code, w
 
 **We run DeployVera on DeployVera.** Our own site and services are deployed the same way our customers deploy theirs.
 
-🌐 [deployvera.com](https://deployvera.com)
+🌐 [deployvera.com](https://deployvera.com/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=org-profile)
 
 ## Open source
 
